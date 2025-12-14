@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Mi Portafolio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+  <link href="./assets/css/custom.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans bg-light">
+
+  <nav class="bg-white shadow-lg fixed w-full z-50">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-between items-center py-4">
+        <a href="index.html" class="text-2xl font-bold text-primary">
+          <span class="text-dark">&lt;</span>MiPortafolio<span class="text-dark">/&gt;</span>
+        </a>
+        <ul class="hidden md:flex space-x-8">
+          <li><a href="index.html" class="font-medium hover:text-primary">Inicio</a></li>
+          <li><a href="portfolio.html" class="font-medium hover:text-primary">Portafolio</a></li>
+          <li><a href="about.html" class="font-medium hover:text-primary">Sobre Mí</a></li>
+          <li><a href="contact.html" class="font-medium hover:text-primary">Contacto</a></li>
+          <li><a href="blog.html" class="font-medium text-primary">Blog</a></li>
+        </ul>
+        <button id="menu-btn" class="md:hidden text-dark text-2xl">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden bg-white py-4 border-t">
+        <ul class="space-y-4">
+          <li><a href="index.html" class="block py-2 px-4 hover:bg-gray-100">Inicio</a></li>
+          <li><a href="portfolio.html" class="block py-2 px-4 hover:bg-gray-100">Portafolio</a></li>
+          <li><a href="about.html" class="block py-2 px-4 hover:bg-gray-100">Sobre Mí</a></li>
+          <li><a href="contact.html" class="block py-2 px-4 hover:bg-gray-100">Contacto</a></li>
+          <li><a href="blog.html" class="block py-2 px-4 hover:bg-gray-100 text-primary">Blog</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO BLOG -->
+  <section class="pt-20 pb-16 bg-gradient-to-r from-orange-500 to-red-500 text-white">
+    <div class="container mx-auto px-4 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Mi Blog</h1>
+      <p class="text-xl max-w-2xl mx-auto">Artículos sobre desarrollo web, mejores prácticas, tutoriales y reflexiones sobre tecnología.</p>
+    </div>
+  </section>
+
+  <!-- ARTÍCULOS DEL BLOG -->
+  <section class="py-20">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <!-- ARTÍCULO 1 -->
+        <article class="card group">
+          <div class="overflow-hidden rounded-lg mb-4">
+            <!-- IMAGEN ARTÍCULO 1 -->
+            <img src="/imagenes/proyectos/proyec1.jpeg" alt="Tailwind CSS" class="w-full h-48 object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="flex items-center text-sm text-gray-500 mb-3">
+            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full mr-3">Frontend</span>
+            <span>15 Marzo, 2024</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3 hover:text-primary transition">
+            <a href="#">Por qué elegí Tailwind CSS para mis proyectos</a>
+          </h3>
+          <p class="text-gray-600 mb-4">Una reflexión sobre las ventajas de usar Tailwind CSS frente a otros frameworks y cómo ha mejorado mi flujo de trabajo.</p>
+          <div class="flex items-center justify-between">
+            <a href="#" class="text-primary font-medium hover:underline">Leer más →</a>
+            <span class="text-gray-500 text-sm">5 min lectura</span>
+          </div>
+        </article>
+        
+        <!-- ARTÍCULO 2 -->
+        <article class="card group">
+          <div class="overflow-hidden rounded-lg mb-4">
+            <!-- IMAGEN ARTÍCULO 2 -->
+            <img src="/imagenes/proyectos/proyec2.jpeg" alt="React Hooks" class="w-full h-48 object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="flex items-center text-sm text-gray-500 mb-3">
+            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full mr-3">React</span>
+            <span>10 Marzo, 2024</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3 hover:text-primary transition">
+            <a href="#">Dominando los Custom Hooks en React</a>
+          </h3>
+          <p class="text-gray-600 mb-4">Guía práctica para crear y usar custom hooks efectivamente, con ejemplos de la vida real y mejores prácticas.</p>
+          <div class="flex items-center justify-between">
+            <a href="#" class="text-primary font-medium hover:underline">Leer más →</a>
+            <span class="text-gray-500 text-sm">8 min lectura</span>
+          </div>
+        </article>
+        
+        <!-- ARTÍCULO 3 -->
+        <article class="card group">
+          <div class="overflow-hidden rounded-lg mb-4">
+            <!-- IMAGEN ARTÍCULO 3 -->
+            <img src="/imagenes/proyectos/proyect3.jpeg" alt="Performance Web" class="w-full h-48 object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="flex items-center text-sm text-gray-500 mb-3">
+            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full mr-3">Performance</span>
+            <span>5 Marzo, 2024</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3 hover:text-primary transition">
+            <a href="#">Optimización Web: Técnicas que realmente funcionan</a>
+          </h3>
+          <p class="text-gray-600 mb-4">Análisis de las técnicas más efectivas para mejorar el rendimiento de sitios web, basado en métricas reales.</p>
+          <div class="flex items-center justify-between">
+            <a href="#" class="text-primary font-medium hover:underline">Leer más →</a>
+            <span class="text-gray-500 text-sm">12 min lectura</span>
+          </div>
+        </article>
+        
+        <!-- ARTÍCULO 4 -->
+        <article class="card group">
+          <div class="overflow-hidden rounded-lg mb-4">
+            <img src="/imagenes/proyectos/proyect0001.jpeg" alt="Git Workflow" class="w-full h-48 object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="flex items-center text-sm text-gray-500 mb-3">
+            <span class="bg-gray-100 text-gray-800 px-3 py-1 rounded-full mr-3">Git</span>
+            <span>28 Febrero, 2024</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3 hover:text-primary transition">
+            <a href="#">Mi flujo de trabajo con Git en equipo</a>
+          </h3>
+          <p class="text-gray-600 mb-4">Cómo organizo mis ramas, commits y pull requests para mantener un código limpio y colaborativo.</p>
+          <div class="flex items-center justify-between">
+            <a href="#" class="text-primary font-medium hover:underline">Leer más →</a>
+            <span class="text-gray-500 text-sm">6 min lectura</span>
+          </div>
+        </article>
+        
+        <!-- ARTÍCULO 5 -->
+        <article class="card group">
+          <div class="overflow-hidden rounded-lg mb-4">
+            <img src="/imagenes/proyectos/proyect02.png" alt="API Design" class="w-full h-48 object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="flex items-center text-sm text-gray-500 mb-3">
+            <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full mr-3">Backend</span>
+            <span>20 Febrero, 2024</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3 hover:text-primary transition">
+            <a href="#">Principios de diseño REST API que todos deberían seguir</a>
+          </h3>
+          <p class="text-gray-600 mb-4">Los 10 principios esenciales para crear APIs RESTful escalables, mantenibles y fáciles de usar.</p>
+          <div class="flex items-center justify-between">
+            <a href="#" class="text-primary font-medium hover:underline">Leer más →</a>
+            <span class="text-gray-500 text-sm">10 min lectura</span>
+          </div>
+        </article>
+        
+        <!-- ARTÍCULO 6 -->
+        <article class="card group">
+          <div class="overflow-hidden rounded-lg mb-4">
+            <img src="/imagenes/proyectos/proyect01.jpeg" alt="Career Advice" class="w-full h-48 object-cover group-hover:scale-105 transition duration-500">
+          </div>
+          <div class="flex items-center text-sm text-gray-500 mb-3">
+            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full mr-3">Carrera</span>
+            <span>15 Febrero, 2024</span>
+          </div>
+          <h3 class="text-xl font-bold mb-3 hover:text-primary transition">
+            <a href="#">Cómo construir un portafolio que destaque</a>
+          </h3>
+          <p class="text-gray-600 mb-4">Lecciones aprendidas al crear mi propio portafolio y consejos para que el tuyo impresione a reclutadores.</p>
+          <div class="flex items-center justify-between">
+            <a href="#" class="text-primary font-medium hover:underline">Leer más →</a>
+            <span class="text-gray-500 text-sm">7 min lectura</span>
+          </div>
+        </article>
+      </div>
+      
+      <!-- PAGINACIÓN -->
+      <div class="flex justify-center mt-12">
+        <nav class="flex items-center space-x-2">
+          <a href="#" class="w-10 h-10 flex items-center justify-center rounded-lg bg-primary text-white">
+            1
+          </a>
+          <a href="#" class="w-10 h-10 flex items-center justify-center rounded-lg bg-gray-200 hover:bg-gray-300">
+            2
+          </a>
+          <a href="#" class="w-10 h-10 flex items-center justify-center rounded-lg bg-gray-200 hover:bg-gray-300">
+            3
+          </a>
+          <span class="px-2">...</span>
+          <a href="#" class="w-10 h-10 flex items-center justify-center rounded-lg bg-gray-200 hover:bg-gray-300">
+            5
+          </a>
+          <a href="#" class="w-10 h-10 flex items-center justify-center rounded-lg bg-gray-200 hover:bg-gray-300">
+            <i class="bi bi-chevron-right"></i>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="py-20 bg-gradient-to-r from-primary to-secondary text-white text-center">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold mb-6">Suscríbete a mi Newsletter</h2>
+      <p class="text-xl mb-10 max-w-2xl mx-auto">Recibe artículos exclusivos, tutoriales y consejos sobre desarrollo web directamente en tu correo.</p>
+      
+      <form class="max-w-md mx-auto">
+        <div class="flex flex-col sm:flex-row gap-4">
+          <input type="email" placeholder="Tu email" 
+                 class="flex-1 p-4 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-white">
+          <button type="submit" class="btn-primary bg-white text-primary hover:bg-gray-100 px-8">
+            Suscribirse
+          </button>
+        </div>
+        <p class="text-sm mt-4 opacity-80">Sin spam. Puedes darte de baja en cualquier momento.</p>
+      </form>
+    </div>
+  </section>
+
+  
+  <footer class="bg-dark text-white py-12">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-8 md:mb-0">
+          <h3 class="text-2xl font-bold mb-4">&lt;MiPortafolio<span class="text-primary">/&gt;</span></h3>
+          <p class="text-gray-400">Compartiendo conocimiento, creando soluciones.</p>
+        </div>
+        <div class="flex space-x-6 text-2xl">
+          <a href="#" class="hover:text-primary"><i class="bi bi-github"></i></a>
+          <a href="#" class="hover:text-primary"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="hover:text-primary"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="hover:text-primary"><i class="bi bi-envelope"></i></a>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+        <p>&copy; 2024 Mi Portafolio. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>

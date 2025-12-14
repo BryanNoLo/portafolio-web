@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis Proyectos | Portafolio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+  <link href="./assets/css/custom.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans bg-light">
+  <nav class="bg-white shadow-lg fixed w-full z-50">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-between items-center py-4">
+        <a href="index.html" class="text-2xl font-bold text-primary">
+          <span class="text-dark">&lt;</span>MiPortafolio<span class="text-dark">/&gt;</span>
+        </a>
+        <ul class="hidden md:flex space-x-8">
+          <li><a href="index.html" class="font-medium hover:text-primary">Inicio</a></li>
+          <li><a href="portfolio.html" class="font-medium text-primary">Portafolio</a></li>
+          <li><a href="about.html" class="font-medium hover:text-primary">Sobre Mí</a></li>
+          <li><a href="contact.html" class="font-medium hover:text-primary">Contacto</a></li>
+          <li><a href="blog.html" class="font-medium hover:text-primary">Blog</a></li>
+        </ul>
+        <button id="menu-btn" class="md:hidden text-dark text-2xl">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+      <div id="mobile-menu" class="hidden md:hidden bg-white py-4 border-t">
+        <ul class="space-y-4">
+          <li><a href="index.html" class="block py-2 px-4 hover:bg-gray-100">Inicio</a></li>
+          <li><a href="portfolio.html" class="block py-2 px-4 hover:bg-gray-100 text-primary">Portafolio</a></li>
+          <li><a href="about.html" class="block py-2 px-4 hover:bg-gray-100">Sobre Mí</a></li>
+          <li><a href="contact.html" class="block py-2 px-4 hover:bg-gray-100">Contacto</a></li>
+          <li><a href="blog.html" class="block py-2 px-4 hover:bg-gray-100">Blog</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO PORTAFOLIO -->
+  <section class="pt-20 pb-16 bg-gradient-to-r from-primary to-secondary text-white">
+    <div class="container mx-auto px-4 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Mi Portafolio</h1>
+      <p class="text-xl max-w-2xl mx-auto">Una colección de mis proyectos más destacados, donde aplico tecnologías modernas y soluciones innovadoras.</p>
+    </div>
+  </section>
+
+  <!-- FILTROS -->
+  <div class="bg-white py-8 shadow-sm">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-wrap justify-center gap-4">
+        <button class="px-6 py-2 rounded-full bg-primary text-white font-medium">Todos</button>
+        <button class="px-6 py-2 rounded-full bg-gray-200 hover:bg-gray-300 font-medium">Web</button>
+        <button class="px-6 py-2 rounded-full bg-gray-200 hover:bg-gray-300 font-medium">Móvil</button>
+        <button class="px-6 py-2 rounded-full bg-gray-200 hover:bg-gray-300 font-medium">Diseño</button>
+        <button class="px-6 py-2 rounded-full bg-gray-200 hover:bg-gray-300 font-medium">Full Stack</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROYECTOS -->
+  <section class="py-20">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- PROYECTO 1 -->
+        <div id="proyecto1" class="card group">
+          <div class="relative overflow-hidden rounded-lg mb-4">
+            <img src="/imagenes/proyectos/proyecto01.jpeg" alt="E-commerce" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+            <div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-90 transition duration-300 flex items-center justify-center">
+              <button data-modal="modal1" class="text-white text-lg font-semibold">Ver Detalles</button>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Tienda E-commerce</h3>
+          <p class="text-gray-600 mb-4">Plataforma completa de ventas online con React y Node.js.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="bg-blue-100 text-blue-800 text-sm px-3 py-1 rounded">React</span>
+            <span class="bg-green-100 text-green-800 text-sm px-3 py-1 rounded">Node.js</span>
+            <span class="bg-yellow-100 text-yellow-800 text-sm px-3 py-1 rounded">MongoDB</span>
+            <span class="bg-red-100 text-red-800 text-sm px-3 py-1 rounded">Stripe</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <a href="https://github.com/BryanNoLo/TechPro-master.git" target="_blank" class="text-primary hover:underline">
+              <i class="bi bi-github mr-1"></i> Código
+            </a>
+            <button data-modal="modal1" class="btn-primary py-2 px-4">Ver Proyecto</button>
+          </div>
+        </div>
+
+        <!-- PROYECTO 2 -->
+        <div id="proyecto2" class="card group">
+          <div class="relative overflow-hidden rounded-lg mb-4">
+            <img src="/imagenes/proyectos/proyecto02.png" alt="App Tareas" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+            <div class="absolute inset-0 bg-secondary opacity-0 group-hover:opacity-90 transition duration-300 flex items-center justify-center">
+              <button data-modal="modal2" class="text-white text-lg font-semibold">Ver Detalles</button>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold mb-2">App de Gestión de Tareas</h3>
+          <p class="text-gray-600 mb-4">Aplicación móvil para organización personal con React Native.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="bg-blue-100 text-blue-800 text-sm px-3 py-1 rounded">React Native</span>
+            <span class="bg-purple-100 text-purple-800 text-sm px-3 py-1 rounded">Firebase</span>
+            <span class="bg-green-100 text-green-800 text-sm px-3 py-1 rounded">Expo</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <a href="https://github.com/BryanNoLo/Card-Tailwind.git" target="_blank" class="text-primary hover:underline">
+              <i class="bi bi-github mr-1"></i> Código
+            </a>
+            <button data-modal="modal2" class="btn-primary py-2 px-4">Ver Proyecto</button>
+          </div>
+        </div>
+
+        <!-- PROYECTO 3 -->
+        <div id="proyecto3" class="card group">
+          <div class="relative overflow-hidden rounded-lg mb-4">
+            <img src="/imagenes/proyectos/proyecto3.jpeg" alt="Dashboard" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+            <div class="absolute inset-0 bg-green-600 opacity-0 group-hover:opacity-90 transition duration-300 flex items-center justify-center">
+              <button data-modal="modal3" class="text-white text-lg font-semibold">Ver Detalles</button>
+            </div>
+          </div>
+          <h3 class="text-xl font-bold mb-2">Dashboard Analytics</h3>
+          <p class="text-gray-600 mb-4">Panel de control con gráficos y métricas en tiempo real.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="bg-blue-100 text-blue-800 text-sm px-3 py-1 rounded">Vue.js</span>
+            <span class="bg-green-100 text-green-800 text-sm px-3 py-1 rounded">Express</span>
+            <span class="bg-yellow-100 text-yellow-800 text-sm px-3 py-1 rounded">Chart.js</span>
+            <span class="bg-red-100 text-red-800 text-sm px-3 py-1 rounded">Socket.io</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <a href="https://github.com/BryanNoLo/TechPro-master.git" target="_blank" class="text-primary hover:underline">
+              <i class="bi bi-github mr-1"></i> Código
+            </a>
+            <button data-modal="modal3" class="btn-primary py-2 px-4">Ver Proyecto</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODALES -->
+  <!-- Modal 1 -->
+  <div id="modal1" class="modal fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+      <div class="p-6">
+        <div class="flex justify-between items-center mb-6">
+          <h3 class="text-2xl font-bold">Tienda E-commerce</h3>
+          <button class="modal-close text-2xl text-gray-500 hover:text-gray-800">&times;</button>
+        </div>
+        
+        <img src="/imagenes/proyectos/proyecto001.jpeg" alt="E-commerce" class="w-full h-64 object-cover rounded-lg mb-6">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+          <div>
+            <h4 class="font-bold mb-2">Descripción</h4>
+            <p class="text-gray-600">Plataforma de comercio electrónico completa con funcionalidades de carrito de compras, procesamiento de pagos, sistema de reseñas y panel de administración.</p>
+          </div>
+          <div>
+            <h4 class="font-bold mb-2">Tecnologías</h4>
+            <ul class="text-gray-600 list-disc pl-5">
+              <li>React.js (Frontend)</li>
+              <li>Node.js + Express (Backend)</li>
+              <li>MongoDB (Base de datos)</li>
+              <li>Stripe (Pagos)</li>
+              <li>JWT (Autenticación)</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="mb-6">
+          <h4 class="font-bold mb-2">Características Principales</h4>
+          <ul class="grid grid-cols-1 md:grid-cols-2 gap-2">
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Carrito de compras persistente</li>
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Pasarela de pagos segura</li>
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Sistema de reseñas y ratings</li>
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Panel de administración</li>
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Búsqueda y filtros avanzados</li>
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Responsive design</li>
+          </ul>
+        </div>
+        
+        <div class="flex flex-wrap gap-4">
+          <a href="https://github.com/BryanNoLo/TechPro-master.git" target="_blank" class="btn-primary">
+            <i class="bi bi-github mr-2"></i> Ver Código
+          </a>
+          <a href="https://ecommerce-demo.com" target="_blank" class="btn-secondary">
+            <i class="bi bi-box-arrow-up-right mr-2"></i> Ver Demo
+          </a>
+          <button class="modal-close px-6 py-3 border border-gray-300 rounded-lg hover:bg-gray-50">
+            Cerrar
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2 -->
+  <div id="modal2" class="modal fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+      <div class="p-6">
+        <div class="flex justify-between items-center mb-6">
+          <h3 class="text-2xl font-bold">App de Gestión de Tareas</h3>
+          <button class="modal-close text-2xl text-gray-500 hover:text-gray-800">&times;</button>
+        </div>
+        
+        <img src="/imagenes/proyectos/proyecto02.png" alt="App Tareas" class="w-full h-64 object-cover rounded-lg mb-6">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+          <div>
+            <h4 class="font-bold mb-2">Descripción</h4>
+            <p class="text-gray-600">Aplicación móvil para gestión de tareas personales y profesionales con recordatorios, categorías y sincronización en la nube.</p>
+          </div>
+          <div>
+            <h4 class="font-bold mb-2">Tecnologías</h4>
+            <ul class="text-gray-600 list-disc pl-5">
+              <li>React Native</li>
+              <li>Firebase (Backend y Auth)</li>
+              <li>Expo</li>
+              <li>Redux (Gestión de estado)</li>
+              <li>Push Notifications</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="mb-6">
+          <h4 class="font-bold mb-2">Características Principales</h4>
+          <ul class="grid grid-cols-1 md:grid-cols-2 gap-2">
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Sincronización en tiempo real</li>
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Recordatorios con notificaciones push</li>
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Categorías y etiquetas</li>
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Modo offline</li>
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Estadísticas y reportes</li>
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Multiplataforma (iOS/Android)</li>
+          </ul>
+        </div>
+        
+        <div class="flex flex-wrap gap-4">
+          <a href="https://github.com/BryanNoLo/Card-Tailwind.git" target="_blank" class="btn-primary">
+            <i class="bi bi-github mr-2"></i> Ver Código
+          </a>
+          <a href="https://taskapp-demo.com" target="_blank" class="btn-secondary">
+            <i class="bi bi-box-arrow-up-right mr-2"></i> Ver Demo
+          </a>
+          <button class="modal-close px-6 py-3 border border-gray-300 rounded-lg hover:bg-gray-50">
+            Cerrar
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3 -->
+  <div id="modal3" class="modal fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+      <div class="p-6">
+        <div class="flex justify-between items-center mb-6">
+          <h3 class="text-2xl font-bold">Dashboard Analytics</h3>
+          <button class="modal-close text-2xl text-gray-500 hover:text-gray-800">&times;</button>
+        </div>
+        
+        <img src="/imagenes/proyectos/proyecto3.jpeg" alt="Dashboard" class="w-full h-64 object-cover rounded-lg mb-6">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+          <div>
+            <h4 class="font-bold mb-2">Descripción</h4>
+            <p class="text-gray-600">Panel de control interactivo para visualización de datos en tiempo real con múltiples widgets, gráficos y reportes personalizables.</p>
+          </div>
+          <div>
+            <h4 class="font-bold mb-2">Tecnologías</h4>
+            <ul class="text-gray-600 list-disc pl-5">
+              <li>Vue.js 3 (Composition API)</li>
+              <li>Express.js + Socket.io</li>
+              <li>Chart.js + D3.js</li>
+              <li>PostgreSQL</li>
+              <li>Docker + AWS</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="mb-6">
+          <h4 class="font-bold mb-2">Características Principales</h4>
+          <ul class="grid grid-cols-1 md:grid-cols-2 gap-2">
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Actualización en tiempo real</li>
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> 15+ tipos de gráficos diferentes</li>
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Filtros y segmentación avanzada</li>
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Exportación a PDF/Excel</li>
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Paneles personalizables</li>
+            <li class="flex items-center"><i class="bi bi-check-circle-fill text-green-500 mr-2"></i> Dashboard multi-usuario</li>
+          </ul>
+        </div>
+        
+        <div class="flex flex-wrap gap-4">
+          <a href="https://github.com/BryanNoLo/TechPro-master.git" target="_blank" class="btn-primary">
+            <i class="bi bi-github mr-2"></i> Ver Código
+          </a>
+          <a href="https://dashboard-demo.com" target="_blank" class="btn-secondary">
+            <i class="bi bi-box-arrow-up-right mr-2"></i> Ver Demo
+          </a>
+          <button class="modal-close px-6 py-3 border border-gray-300 rounded-lg hover:bg-gray-50">
+            Cerrar
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white py-12">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row justify-between items-center">
+        <div class="mb-8 md:mb-0">
+          <h3 class="text-2xl font-bold mb-4">&lt;MiPortafolio<span class="text-primary">/&gt;</span></h3>
+          <p class="text-gray-400">Transformando ideas en soluciones digitales.</p>
+        </div>
+        <div class="flex space-x-6 text-2xl">
+          <a href="https://github.com/BryanNoLo" target="_blank" class="hover:text-primary"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/bryan-lovo-738582332/" target="_blank" class="hover:text-primary"><i class="bi bi-linkedin"></i></a>
+          <a href="bryanlovo104@gmail.com" class="hover:text-primary"><i class="bi bi-envelope"></i></a>
+          <a href="https://www.instagram.com/bryan620523/?igsh=dnZkeWJ5YmludXdv&utm_source=qr#" target="_blank" class="hover:text-primary"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+        <p>&copy; 2024 Mi Portafolio. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
